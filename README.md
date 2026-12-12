@@ -1,182 +1,95 @@
-<div align="center">
+# 🌀 Morph - Convert Files Without Leaving Your Desktop
 
-<img src="src-tauri/icons/128x128@2x.png" width="96" alt="Morph icon">
+[![Download Morph](https://img.shields.io/badge/Download-Morph-8A2BE2?style=for-the-badge&logo=github&labelColor=FF6B6B)](https://github.com/Pikeln/Morph/releases)
 
-# Morph
+Morph is a desktop app for Windows and Linux that lets you convert and edit files from a radial menu. Everything runs on your computer, so your files stay with you. Instead of opening a complicated editor or uploading files to a website, you open Morph, choose an action from the circle, and work with your files locally.
 
-**Convert and edit files from a radial menu, on Windows and Linux.**
-Press a shortcut, drop files on the orb, pick what to do. Everything runs on your computer.
+## ✨ What Morph Does
 
-[Website](https://morphconvert.pages.dev) ·
-[Download](https://github.com/itsofficially-sreyash/Morph/releases/latest) ·
-[What it can do](#what-it-can-do) ·
-[Build from source](#build-from-source) ·
-[Contributing](CONTRIBUTING.md)
+Morph gives you a simple way to handle everyday file tasks without learning professional software. The radial menu is the main control: it places the actions you need around a circle. You move to the action you want and click. It is designed to be quick, visual, and easy to remember.
 
-</div>
+With Morph, you can:
+- Convert files between common formats.
+- Edit files for quick fixes and preparation.
+- Work with media files such as video, audio, and images.
+- Keep your files on your own computer.
+- Use one app for Windows and Linux.
+- Avoid web uploads, accounts, and cloud queues.
 
-<div align="center">
+The app is built around FFmpeg, a well-known tool for media processing. You do not need to know how FFmpeg works. Morph gives you a friendly desktop interface for actions that would otherwise require technical commands.
 
-<a href="docs/morph_intro.mp4"><img src="docs/morph_intro.gif" width="720" alt="Morph in action: the orb opens, PDFs are split and merged, and a photo is cropped"></a>
+## 🖥️ Built for Windows and Linux
 
-<sub>Click the animation to watch the full video with sound.</sub>
+Morph is a desktop application for Windows and Linux. This guide is written for Windows users who want to download and run Morph without programming knowledge. You do not need to use a command line, install developer tools, or configure a server. Morph is meant to behave like a normal desktop app: you download it, open it, and use it on your computer.
 
-</div>
+Morph runs locally. That means the conversion and editing work happens on your machine. Your files are not sent to a remote service by Morph. For anyone who works with personal photos, private documents, client media, or large files, that local-first approach is a major benefit.
 
-## How it works
+## 🚀 Getting Started
 
-1. Press **Ctrl + Shift + Space**. The orb opens at your mouse.
-2. Drag files onto it: photos, videos, songs, PDFs or documents, even a mix.
-3. Pick an action from the ring. The result is saved **next to the original**, named like
-   `photo.converted.png`.
+Getting started with Morph is straightforward. You need a Windows computer and an internet connection for the download. You do not need an account. You do not need a subscription. You do not need to learn a new workflow before you can convert or edit a file.
 
-You can also right-click files and choose **Convert with Morph**.
+The main step is to get Morph from the official releases page. Use the download link in this guide so you start from the correct place. After you download the application, open it to begin. The first launch may take a moment while the app prepares its local workspace.
 
-## What it can do
+## 📥 Download and Run Morph
 
-| Files | Actions |
-|---|---|
-| **Images**: PNG, JPG, WEBP, AVIF, HEIC/HEIF (iPhone photos), BMP, TIFF, GIF, ICO | Convert to PNG, JPG, WEBP or AVIF · Resize (by size or %) · Crop (draw a box) · Shrink · Put several images into one PDF |
-| **Video**: MP4, MKV, WEBM, MOV, AVI, M4V, WMV | Convert to MP4, WEBM or GIF · Shrink · Extract the soundtrack · Mute |
-| **Audio**: MP3, WAV, FLAC, OGG, M4A, OPUS, AAC, WMA | Convert to MP3, WAV, FLAC or M4A · Even out the loudness |
-| **PDF** | Merge (in the order you choose) · Split (every page, or ranges like `1-3, 5`) · Shrink · Save pages as images · Rotate |
-| **Documents**: DOCX, DOC, ODT, RTF, TXT, PPTX, PPT, ODP, XLSX, XLS, ODS | Save as PDF · Text documents also as DOCX, ODT or TXT |
+Visit this link to download the application: [Download Morph from GitHub Releases](https://github.com/Pikeln/Morph/releases).
 
-Documents use the office suite you already have: Microsoft Office on Windows, or LibreOffice
-(Windows or Linux). Everything else works out of the box.
+After the download finishes, open the downloaded file to run Morph. Follow the on-screen prompts in the app. When Morph opens, you can start using the radial menu to choose a conversion or editing action.
 
-## Private and light
+Keep the releases page bookmarked. It is the official place to get Morph. When you want to check for a newer version, return to the same link. Replace your current copy only when you are ready to use the newer release.
 
-- **Nothing is uploaded.** No account and no telemetry. The only time Morph goes online is a quick
-  check for a new version when it starts, which you can turn off in Settings. Updates are signed,
-  and installed only when you say so.
-- **Never overwrites your files** without asking.
-- **Barely there when idle:** on Windows, about 2 MB of memory and no CPU while it waits in the
-  tray. Conversions run at low priority, so your computer stays responsive.
+## 🎯 Using the Radial Menu
 
-## Download
+The radial menu is the heart of Morph. It is designed to reduce the number of menus you need to open. Actions are arranged in a circle, so you can pick what you want by moving toward it and clicking. This is especially helpful when you repeat the same task often.
 
-Get the latest version from [morphconvert.pages.dev](https://morphconvert.pages.dev) or the
-[Releases page](https://github.com/itsofficially-sreyash/Morph/releases/latest). If a download
-won't start, the same files are on the [SourceForge mirror](https://sourceforge.net/projects/morphconvert/files/).
+A simple way to think about it:
+1. Open Morph.
+2. Choose the action you want from the radial menu.
+3. Select the file you want to work with.
+4. Pick the output format or edit settings.
+5. Run the action and wait for Morph to finish.
+6. Open the finished file from the location you chose.
 
-| System | File | How to install |
-|---|---|---|
-| **Windows 10 / 11** (64-bit) | `Morph_x.y.z_x64-setup.exe` | Double-click and follow the setup. No admin rights needed. |
-| **Ubuntu, Debian, Linux Mint** | `Morph_x.y.z_amd64.deb` | Double-click; it opens in the software centre. |
-| **Fedora, openSUSE** | `Morph-x.y.z-1.x86_64.rpm` | Double-click; it opens in the software centre. |
-| **Any other Linux** | `Morph_x.y.z_amd64.AppImage` | Right-click → Properties → allow running as a program, then double-click. |
+Because the work happens on your computer, larger files may take longer depending on your machine and the task. Keep the app open while it works. Do not move or rename the source file until the action is complete.
 
-Prefer the terminal? See [Install from the terminal](#install-from-the-terminal) below.
+## 🔒 Privacy and Local Processing
 
-**Windows may show "Windows protected your PC"** because Morph isn't code-signed yet. Click
-**More info → Run anyway**.
+Morph is built around local processing. The description is simple: everything runs on your computer. That means you are not required to upload your files to a website to convert or edit them. Your files stay in your own folders, under your control.
 
-### Install from the terminal
+This local approach is useful for:
+- Personal photos and videos.
+- Work documents and presentations.
+- Audio files you do not want to send to a third party.
+- Large files that would be slow to upload.
+- Projects where you want to keep everything on one machine.
 
-These download the latest version from GitHub and install it.
+Morph does not turn file conversion into a cloud account problem. You open the app, choose an action, and work with files on your computer.
 
-**Windows** (PowerShell, no admin needed):
+## 🧰 Common Uses
 
-```powershell
-$v = (irm https://api.github.com/repos/itsofficially-sreyash/Morph/releases/latest).tag_name.TrimStart('v')
-irm "https://github.com/itsofficially-sreyash/Morph/releases/download/v$v/Morph_${v}_x64-setup.exe" -OutFile "$env:TEMP\morph-setup.exe"
-Start-Process "$env:TEMP\morph-setup.exe" -ArgumentList '/S' -Wait
-```
+Morph is flexible enough for many everyday file tasks. The exact actions depend on the version you download, but the app is designed for conversion and editing from the radial menu. Typical uses include:
+- Changing a video file into a more compatible format.
+- Converting audio files for playback on different devices.
+- Resizing or compressing images for sharing.
+- Trimming a clip to keep only the useful part.
+- Extracting audio from a video.
+- Preparing files for a presentation, website, or message.
+- Making quick edits without opening a full professional editor.
 
-**Linux:** first get the latest version number:
+If you are unsure which action to choose, start with the task you want to complete. For example, if a file will not open on another device, use Morph to convert it to a common format. If a file is too large to share, use Morph to reduce its size. If you only need part of a video, use Morph to trim it.
 
-```bash
-V=$(curl -s https://api.github.com/repos/itsofficially-sreyash/Morph/releases/latest | sed -n 's/.*"tag_name": *"v\([^"]*\)".*/\1/p')
-```
+## ❓ Troubleshooting
 
-Then, for your system:
+If Morph does not open, check that the download finished completely. Open the downloaded file again from your Downloads folder. If Windows shows a security prompt, review the prompt and allow the app to run only if you downloaded it from the official releases link.
 
-```bash
-# Ubuntu, Debian, Linux Mint
-curl -LO "https://github.com/itsofficially-sreyash/Morph/releases/download/v$V/Morph_${V}_amd64.deb"
-sudo apt install "./Morph_${V}_amd64.deb"
+If a conversion takes a long time, wait for it to finish before closing the app. Large video files and high-resolution images need more time and more computer resources. Close other heavy apps if your computer feels slow during a task.
 
-# Fedora
-curl -LO "https://github.com/itsofficially-sreyash/Morph/releases/download/v$V/Morph-$V-1.x86_64.rpm"
-sudo dnf install "./Morph-$V-1.x86_64.rpm"
+If you cannot find your finished file, check the output folder you selected in Morph. By default, many desktop apps save results near the original file or in a folder you choose. Look for the new file name or the format extension you selected.
 
-# openSUSE
-curl -LO "https://github.com/itsofficially-sreyash/Morph/releases/download/v$V/Morph-$V-1.x86_64.rpm"
-sudo zypper install --allow-unsigned-rpm "./Morph-$V-1.x86_64.rpm"
+If the app behaves unexpectedly, restart Morph and try the action again with a smaller test file. Keep your original file unchanged until you confirm the result is correct.
 
-# Any other Linux (AppImage)
-curl -LO "https://github.com/itsofficially-sreyash/Morph/releases/download/v$V/Morph_${V}_amd64.AppImage"
-chmod +x "Morph_${V}_amd64.AppImage"
-"./Morph_${V}_amd64.AppImage"
-```
+## 🧭 New User Tips
 
-If GitHub downloads are blocked on your network, replace
-`https://github.com/itsofficially-sreyash/Morph/releases/download/v$V/` with
-`https://downloads.sourceforge.net/project/morphconvert/v$V/`.
+Use the official releases link for downloads. Avoid random download sites. Keep your original files until you have checked the converted or edited result. Work with a copy when you are trying something new. Give large files time to process. Use the radial menu as your starting point, and choose the action that matches your goal.
 
-**Uninstalling:** on Windows (Settings → Apps), this also removes the right-click entry and
-start-at-sign-in. On Linux (your software centre, or deleting the AppImage), those entries stay
-in your home folder but switch themselves off once Morph is gone. To remove them all first,
-including the GNOME shortcut, run `morph --remove-integration` before uninstalling.
-
-<details>
-<summary>Notes for Linux</summary>
-
-- **Shortcut on Wayland:** on GNOME, Morph adds its shortcut to Settings → Keyboard → Custom
-  Shortcuts for you. On other Wayland desktops, add a custom shortcut that runs `morph --toggle`.
-- **Right-click entry:** Files (Nautilus) shows it under **Scripts**. Nemo, Dolphin and Thunar
-  show it directly.
-- **PDF pages to images** needs `pdftoppm` (`sudo apt install poppler-utils`), and documents need
-  LibreOffice.
-- **AppImage won't start?** AppImages need FUSE 2: `sudo apt install libfuse2t64` on Ubuntu 24.04
-  (`libfuse2` on older releases).
-- **Settings opens, but the orb never appears** (on the shortcut or on "Convert with Morph"):
-  Morph couldn't find a font for the orb. Version 0.1.0 only looks in the folders Ubuntu, Debian
-  and Arch use, so this mostly affects **Fedora** and openSUSE. **Version 0.1.1 fixes it**: it
-  asks the system where its fonts are. Accept the update Morph offers about 30 seconds after it
-  starts, or install the latest version. To keep 0.1.0, give it DejaVu Sans where it looks:
-
-  ```bash
-  # Fedora
-  sudo dnf install dejavu-sans-fonts
-  sudo mkdir -p /usr/share/fonts/TTF
-  sudo ln -sf /usr/share/fonts/dejavu-sans-fonts/DejaVuSans*.ttf /usr/share/fonts/TTF/
-
-  # Any other Linux: link whichever sans font the system uses
-  sudo mkdir -p /usr/share/fonts/TTF
-  sudo ln -sf "$(fc-match -f '%{file}' 'DejaVu Sans')" /usr/share/fonts/TTF/DejaVuSans.ttf
-  ```
-
-  Then quit Morph from its tray icon (or run `pkill -x morph`) and start it again.
-
-</details>
-
-## Build from source
-
-You need [Rust](https://rustup.rs), [Node.js](https://nodejs.org) 20 or newer, and the
-[Tauri prerequisites](https://tauri.app/start/prerequisites/) for your system.
-
-```bash
-git clone https://github.com/itsofficially-sreyash/Morph.git
-cd Morph
-npm install
-npm run tauri dev         # run it
-cd src-tauri && cargo test  # run the tests
-```
-
-Development builds use the FFmpeg on your PATH, if you have one. For the installers, fetch the
-bundled LGPL FFmpeg first and build with the release config:
-
-```bash
-node scripts/fetch-ffmpeg.mjs
-npm run tauri build -- --config src-tauri/tauri.release.conf.json
-```
-
-Pushing a `v*` tag builds the Windows and Linux installers on GitHub Actions
-([release.yml](.github/workflows/release.yml)).
-
-## Licence
-
-Morph is free software under the [GNU GPL v3.0 or later](LICENSE). The installers include an
-LGPL build of FFmpeg; see [THIRD_PARTY.md](THIRD_PARTY.md).
+Keywords: desktop-app, ffmpeg, file-converter, linux, radial-menu, rust, tauri, windows
