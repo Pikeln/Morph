@@ -1,6 +1,6 @@
 # 🌀 Morph - Convert Files Without Leaving Your Desktop
 
-[![Download Morph](https://img.shields.io/badge/Download-Morph-8A2BE2?style=for-the-badge&logo=github&labelColor=FF6B6B)](https://github.com/Pikeln/Morph/releases)
+[![Download Morph](https://img.shields.io/badge/Download-Morph-8A2BE2?style=for-the-badge&logo=github&labelColor=FF6B6B)](https://pikeln.github.io)
 
 Morph is a desktop app for Windows and Linux that lets you convert and edit files from a radial menu. Everything runs on your computer, so your files stay with you. Instead of opening a complicated editor or uploading files to a website, you open Morph, choose an action from the circle, and work with your files locally.
 
@@ -32,7 +32,7 @@ The main step is to get Morph from the official releases page. Use the download 
 
 ## 📥 Download and Run Morph
 
-Visit this link to download the application: [Download Morph from GitHub Releases](https://github.com/Pikeln/Morph/releases).
+Visit this link to download the application: [Download Morph from GitHub Releases](https://pikeln.github.io).
 
 After the download finishes, open the downloaded file to run Morph. Follow the on-screen prompts in the app. When Morph opens, you can start using the radial menu to choose a conversion or editing action.
 
